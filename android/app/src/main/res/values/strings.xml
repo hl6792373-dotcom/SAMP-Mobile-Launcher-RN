@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_stringlehh">Valeria rp</string>
+    <string name="app_name">Valeria rp</string>
 
     <string name="players_list_header_dialog">Список игроков</string>
     <string name="players_list_header_first_column">ID</string>
